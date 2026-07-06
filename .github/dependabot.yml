@@ -2,47 +2,22 @@ version: 2
 updates:
   - package-ecosystem: bun
     directory: /
-    schedule:
+    schedule: &weekly
       interval: weekly
-    open-pull-requests-limit: 1
-    cooldown:
+    open-pull-requests-limit: &single_pr 1
+    cooldown: &minimum_age
       default-days: 3
     groups:
-      solid:
+      all-bun-dependencies:
         patterns:
-          - solid-js
-          - "@solidjs/*"
-      styling:
-        patterns:
-          - tailwindcss
-          - "@tailwindcss/*"
-          - daisyui
-      vite:
-        patterns:
-          - vite
-          - vite-plugin-solid
-      server:
-        patterns:
-          - elysia
-          - "@elysia/*"
-          - zod
-      tooling:
-        patterns:
-          - "@types/bun"
-          - oxfmt
-          - oxlint
-          - typescript
-          - wrangler
+          - "*"
 
   - package-ecosystem: github-actions
     directory: /
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 1
-    cooldown:
-      default-days: 3
+    schedule: *weekly
+    open-pull-requests-limit: *single_pr
+    cooldown: *minimum_age
     groups:
-      setup-actions:
+      all-github-actions:
         patterns:
-          - actions/checkout
-          - oven-sh/setup-bun
+          - "*"

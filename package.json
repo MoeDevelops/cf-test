@@ -8,7 +8,6 @@
   "scripts": {
     "dev": "bun run --parallel -F '*' dev",
     "build": "bun run --parallel -F '*' build",
-    "build:worker": "bun run -F web build && bun run -F server build:worker",
     "format": "oxfmt",
     "lint": "oxlint",
     "typecheck": "tsc",

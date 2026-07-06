@@ -2,8 +2,7 @@
   "name": "server",
   "scripts": {
     "dev": "NODE_ENV=development bun --watch run src/index.ts",
-    "build": "bun build --minify --target bun --outfile ../../build/server.js src/index.ts",
-    "build:worker": "bun build --target node --outfile ../../build/worker.js src/worker.ts"
+    "build": "bun build --minify --target bun --outfile ../../build/server.js src/index.ts"
   },
   "dependencies": {
     "@elysia/static": "^1.4.11",

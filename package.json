@@ -6,8 +6,8 @@
   ],
   "type": "module",
   "scripts": {
-    "dev": "",
-    "build": "bun run -F web build && bun run -F server build",
+    "dev": "bun run --parallel --filter '*' dev",
+    "build": "bun run --parallel --filter '*' build",
     "format": "oxfmt",
     "lint": "oxlint",
     "typecheck": "tsc",

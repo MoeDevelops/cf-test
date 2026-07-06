@@ -5,6 +5,7 @@
     "build": "vite build"
   },
   "dependencies": {
+    "@elysia/eden": "^1.4.10",
     "@solidjs/router": "^0.16.1",
     "solid-js": "^1.9.14"
   },

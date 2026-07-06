@@ -12,10 +12,6 @@ if (!app) {
 }
 
 render(
-  () => (
-    <Router base="web" root={(props) => <App>{props.children as Element}</App>}>
-      {routes}
-    </Router>
-  ),
+  () => <Router root={(props) => <App>{props.children as Element}</App>}>{routes}</Router>,
   app,
 )

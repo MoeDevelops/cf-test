@@ -11,6 +11,6 @@ export const routes: RouteDefinition[] = [
   },
   {
     path: "/about",
-    component: About
-  }
+    component: About,
+  },
 ]

@@ -1,12 +1,12 @@
 "$schema" = "./node_modules/wrangler/config-schema.json"
 name = "cf-test"
-main = "apps/server/src/worker.ts"
+main = "build/worker.js"
 compatibility_date = "2026-07-05"
 
 [build]
-command = "bun run -F web build && bun run -F server build:worker"
+command = "bun run build:worker"
 
 [assets]
-directory = "./build/web"
+directory = "build/web"
 not_found_handling = "single-page-application"
 run_worker_first = ["/api/*"]

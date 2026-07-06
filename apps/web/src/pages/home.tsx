@@ -7,5 +7,10 @@ export default function Home() {
     return response.data
   })
 
-  return <div>{hello.loading ? "Loading..." : (hello() ?? "No response")}</div>
+  return (
+    <div>
+      <div>Home</div>
+      <div>{hello.loading ? "Loading..." : (hello() ?? "No response")}</div>
+    </div>
+  )
 }

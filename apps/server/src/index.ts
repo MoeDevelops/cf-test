@@ -1,12 +1,7 @@
 import { Elysia } from "elysia"
 import { staticPlugin } from "@elysia/static"
 import api from "./api"
-import { z } from "zod"
-
-export const NODE_ENV = z
-  .enum(["development", "production", "test"])
-  .default("production")
-  .parse(Bun.env.NODE_ENV)
+import { NODE_ENV } from "./lib/env"
 
 const assets = NODE_ENV === "production" ? "web/" : "../../build/web/"
 

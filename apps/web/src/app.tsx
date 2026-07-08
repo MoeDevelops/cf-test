@@ -1,5 +1,6 @@
 import { A } from "@solidjs/router"
 import { type Component, Suspense } from "solid-js"
+import { InstallBanner } from "./components/install-banner"
 
 const App: Component<{ children: Element }> = (props) => {
   return (
@@ -22,6 +23,8 @@ const App: Component<{ children: Element }> = (props) => {
       <main class="m-8">
         <Suspense fallback={<div class="opacity-50">Loading...</div>}>{props.children}</Suspense>
       </main>
+
+      <InstallBanner />
     </>
   )
 }
